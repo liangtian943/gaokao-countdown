@@ -1,2 +1,3 @@
 # gaokao-countdown
-A gaokao countdown homepage by a high school student
+
+高考倒计时主页，足球战术板风格，2027年6月高考，作者是甘肃高三学生，学习前端中。
